@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TokenGuard</string>
+    <string name="accessibility_service_description">TokenGuard only checks which app is currently in the foreground so it can run your live Time Token timer and vanish the notification when you exit. No screen content, text, or passwords are ever read, and all usage data stays 100% on your device.</string>
+</resources>
